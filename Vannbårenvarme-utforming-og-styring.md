@@ -6,10 +6,10 @@
 
 ###  Kombinert temperatur regulering og mengderegulering er best.
   
-  Temperatur regulering.
+  - Temperatur regulering.
   Utekompensering kurve, regulering av vanntemperatur på tur, med hensyn på utetemp kompensering og rom temperatur, slik at ved avvik fra ønsket rom temp, 
   paralell forskyves utekompenseringskurven vertikalt deretter..
 
-  Mengde regulering
+  - Mengde regulering
   regulerer vannsirkulasjon med ventil.
 
